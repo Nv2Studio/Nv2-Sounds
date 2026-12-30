@@ -20,6 +20,9 @@ Free mod for GTA 6 story mode on PC, by Nv2Days. Game version 1.0.2.1 only.
 <img width="1280" height="720" alt="NV2 Sounds Katalog 2" src="https://github.com/user-attachments/assets/c5935840-b2cb-4b83-b5e0-964d7e5a652a" />
 <img width="1280" height="720" alt="NV2 Sounds Katalog 1" src="https://github.com/user-attachments/assets/d0429904-3476-4437-9147-9e7985f40b6d" />
 
+## [⬇ Download / İndir](https://github.com/Nv2Studio/Nv2-Sounds/releases/latest)
+Download the `NV2.Sounds.1.2.2.zip` file, not "Source code". / "Source code" değil, `NV2.Sounds.1.2.2.zip` dosyasını indir.
+
 ## Install
 1. Close the game.
 2. Download `NV2 Sounds 1.2.2.zip` under Assets in the release. Copy everything inside its `mods` folder into the `mods` folder of your VODKA port. Say yes to merging folders.
