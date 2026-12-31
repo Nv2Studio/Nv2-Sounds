@@ -54,20 +54,49 @@ Help and news: https://discord.gg/MtMuwZWtR
 
 ---
 
-## Türkçe
+# Türkçe
 
-Leonida için bir araba ses sistemi atölyesi. Kendi arabana subwoofer ve LED tak, her parçayı kendin yerleştir, bası içeride de dışarıda da duy. Ücretsizdir, sadece hikâye modu içindir ve yalnızca oyunun 1.0.2.1 sürümünde çalışır.
+Leonida için bir araba ses sistemi atölyesi. Kendi arabana subwoofer ve LED tak, her parçayı kendin yerleştir, bası içeride de dışarıda da duy.
 
-**Kurulum**
+GTA 6 hikâye modu için ücretsiz PC modu, yapan Nv2Days. Sadece oyunun 1.0.2.1 sürümünde çalışır.
+
+## Özellikler
+- $500 ile $7.500 arasında, araba başına bir kez alınan dört ses kategorisi. Yükseltirken yalnızca aradaki farkı ödersin.
+- Konileri oynayan ve açık bagaj kapağını titreten 18 subwoofer. Altısı ışıklı.
+- On ışık, yedi amfi ve ekolayzer.
+- Rainbow dahil 11 renk: sabit, yanıp sönen ya da basla birlikte.
+- Parçayı almadan önce mouse ile çevir, sonra yerini, yönünü ve boyutunu kendin ayarla. MY CAR'dan sonradan düzenle ya da çıkar.
+- Araç menüsünün radyo sayfasında B ile basın gücünü ayarla.
+- Müzik açıkken park et, insanlar tepki versin: kimi beğenir, kimi söylenir, kimi telefonla çeker, nadiren de arkadaşlar gelip dans eder.
+
+## Kurulum
 1. Oyunu kapat.
-2. Zip'teki `mods` klasörünün içindeki her şeyi VODKA portunun `mods` klasörüne kopyala. Klasörler birleştirilsin mi diye sorarsa evet de.
+2. Release sayfasındaki Assets kısmından `NV2.Sounds.1.2.2.zip` dosyasını indir. İçindeki `mods` klasöründe ne varsa VODKA portunun `mods` klasörüne kopyala. Klasörler birleştirilsin mi diye sorarsa evet de.
 3. Orada daha yeni bir `ViceHook.dll` ya da `vicerpf_mods.dll` varsa kendininkini koru.
-4. Oyunu aç, haritadaki hoparlör simgesini takip ederek NV2 SOUNDS tabelasına git.
+4. Oyunu aç, haritadaki hoparlör simgesini takip ederek NV2 SOUNDS tabelasına git (Compass Marine).
 5. Arabayla kırmızı kepengin önünde dur, korna çal ve içeri gir. K'ye bas.
 
-Bas güçlüdür, özellikle kulaklıkla düşük sesle başla. Mod kullanmadan önce kaydını yedekle.
+## Gereksinimler
+- Oyunun 1.0.2.1 sürümü, hikâye modu
+- Yalnızca VODKA ile denendi
+- Atölye için klavye
 
-**İzinler:** Bu modu, değiştirilmiş olsun ya da olmasın, hiçbir yerde yeniden yükleme veya paylaşma. Videolarda ve yayınlarda kullanmak serbesttir.
+## Bilmen gerekenler
+- Bas güçlüdür. Özellikle kulaklıkla, düşük sesle başla.
+- Parçalar arabanın modeline ve plakasına bağlıdır. `mods\SoundSystem.txt` dosyasında tutulur; güncellerken de bu dosyayı sakla.
+- Kendi `am_ld_icons.ztyp` dosyasını getiren başka bir modla birlikte kullanma.
+- Hiçbir oyun dosyası değişmez. Mod kullanmadan önce kaydını yedekle.
+
+## Kaldırma
+1. Oyunu kapat, `NV2Sounds.asi` dosyasını ve `mods\loose\NV2SoundSystem` klasörünü sil.
+2. `ViceHook.dll` ve `vicerpf_mods.dll` dosyalarını yalnızca başka bir mod kullanmıyorsa sil.
+
+## İzinler
+- Bu modu, değiştirilmiş olsun ya da olmasın, hiçbir yerde yeniden yükleme veya paylaşma. Yalnızca Nv2Days paylaşabilir.
+- Videolarda ve yayınlarda kullanmak serbesttir.
+- ViceHook ve vicerpf_mods kendi yapımcılarına aittir. Lisansları zip'in içindedir.
+
+Yardım ve haberler: https://discord.gg/MtMuwZWtR
 
 <img width="1920" height="1080" alt="NV2 Sounds 2" src="https://github.com/user-attachments/assets/e9e729e4-3f96-4dd9-af43-6b876ad2ef05" />
 <img width="1920" height="1080" alt="NV2 Sounds 4" src="https://github.com/user-attachments/assets/6beaf60f-6482-4f8f-981e-280236242342" />
