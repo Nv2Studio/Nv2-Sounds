@@ -1,5 +1,5 @@
 # NV2 Sounds
-<img width="1920" height="1080" alt="NV2 Sounds 1" src="https://github.com/user-attachments/assets/19b2214b-936d-4a7c-9e19-1ff3f1d7e235" />
+<img width="1920" height="1080" alt="NV2 Sounds" src="images/nv2-sounds.jpg" />
 
 A car sound workshop for Leonida. Put subwoofers and LED lights in your own car, place every part yourself and hear the bass, inside and outside.
 
