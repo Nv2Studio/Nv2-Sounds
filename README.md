@@ -5,16 +5,16 @@ A car sound workshop for Leonida. Put subwoofers and LED lights in your own car,
 
 Free mod for GTA 6 story mode on PC, by Nv2Days. Game version 1.0.2.1 only.
 
-**[English](#which-version-do-i-need) | [Türkçe](#türkçe)**
+**[English](#supported-mod-loaders) | [Türkçe](#türkçe)**
 
-## Which version do I need?
+## Supported mod loaders
 
-| You play with | Version | Download | How to install |
+| Mod loader | Supported | Download | How to install |
 |---|---|---|---|
-| **ViceHook** (VODKA, without VISE) | NV2 Sounds 1.2.3 ViceHook | [⬇ Download](https://github.com/Nv2Studio/Nv2-Sounds/releases/latest) | [Install](#nv2-sounds-123-vicehook) |
-| **VISE** 1.2.5 or newer | NV2 Sounds 1.2.4 VISE Beta | [⬇ Download](https://github.com/Nv2Studio/Nv2-Sounds/releases/tag/v1.2.4-vise-beta) | [Install](#nv2-sounds-124-vise-beta) |
+| **ViceHook** (VODKA, without VISE) | ✅ Yes | [⬇ Releases](https://github.com/Nv2Studio/Nv2-Sounds/releases) | [ViceHook](#vicehook) |
+| **VISE** 1.2.5 or newer | ✅ Yes | [⬇ Releases](https://github.com/Nv2Studio/Nv2-Sounds/releases) | [VISE](#vise) |
 
-Install only one of the two. Take the `NV2.Sounds...zip` file, not "Source code". The file for VISE has "VISE" in its name.
+Each mod loader has its own release and its own version number. On the releases page, choose the newest one with the name of your mod loader and take the `NV2.Sounds...zip` file, not "Source code". Install only one of the two.
 
 ## Features
 - Four sound categories, $500 to $7,500, bought once for each car. An upgrade costs only the difference.
@@ -33,14 +33,14 @@ Install only one of the two. Take the `NV2.Sounds...zip` file, not "Source code"
 
 ---
 
-## NV2 Sounds 1.2.3 ViceHook
+## ViceHook
 <img width="1920" height="1080" alt="NV2 Sounds ViceHook" src="images/nv2-sounds-vicehook.jpg" />
 
-For VODKA with ViceHook, without VISE. **[⬇ Download 1.2.3 ViceHook](https://github.com/Nv2Studio/Nv2-Sounds/releases/latest)**
+For VODKA with ViceHook, without VISE. **[⬇ Download](https://github.com/Nv2Studio/Nv2-Sounds/releases)**
 
 ### Install
 1. Close the game.
-2. Download `NV2.Sounds.1.2.3.zip` under Assets in the release. Copy everything inside its `mods` folder into the `mods` folder of your VODKA port. Say yes to merging folders.
+2. Download the ViceHook version from the releases page. Copy everything inside its `mods` folder into the `mods` folder of your VODKA port. Say yes to merging folders.
 3. If a newer `ViceHook.dll` or `vicerpf_mods.dll` is already there, keep yours.
 4. Start the game and follow the loudspeaker icon on the map to the NV2 SOUNDS sign (Compass Marine).
 5. Stop at the red shutter in a car, sound the horn and drive in. Press K.
@@ -56,12 +56,8 @@ For VODKA with ViceHook, without VISE. **[⬇ Download 1.2.3 ViceHook](https://g
 3. Use the new `vicerpf_mods.dll` from the zip, unless yours is newer.
 4. Keep `mods\SoundSystem.txt`: your parts are in it.
 
-### What's new in 1.2.3
-- Includes `vicerpf_mods.dll` 0.2.8. This fixes speakers that stay on "LOADING..." when another mod loader is installed.
-- The menu now tells you when the model files are not loaded, instead of loading forever.
-
 ### Speakers show "MODEL FILES NOT LOADED"?
-Copy the whole `loose` folder again and use `vicerpf_mods.dll` 0.2.8 or newer. It is in the zip.
+Copy the whole `loose` folder again and use the `vicerpf_mods.dll` from the zip, unless yours is newer.
 
 ### Remove
 1. Close the game and delete `NV2Sounds.asi` and the folder `mods\loose\NV2SoundSystem`.
@@ -69,12 +65,11 @@ Copy the whole `loose` folder again and use `vicerpf_mods.dll` 0.2.8 or newer. I
 
 ---
 
-## NV2 Sounds 1.2.4 VISE Beta
-<img width="1920" height="1080" alt="NV2 Sounds VISE Beta" src="images/nv2-sounds-vise-beta.jpg" />
+## VISE
+<img width="1920" height="1080" alt="NV2 Sounds VISE" src="images/nv2-sounds-vise.jpg" />
+<img width="1920" height="1080" alt="NV2 Sounds on the map" src="images/nv2-sounds-map-vise.jpg" />
 
-Only for [VISE (VI Script Extender)](https://github.com/letilav0/VISE) 1.2.5 or newer. **[⬇ Download 1.2.4 VISE Beta](https://github.com/Nv2Studio/Nv2-Sounds/releases/tag/v1.2.4-vise-beta)**
-
-This is the first VISE version and updates will follow.
+Only for [VISE (VI Script Extender)](https://github.com/letilav0/VISE) 1.2.5 or newer. **[⬇ Download](https://github.com/Nv2Studio/Nv2-Sounds/releases)**
 
 ### Install
 1. Close the game.
@@ -88,8 +83,12 @@ This is the first VISE version and updates will follow.
 - Game version 1.0.2.1, story mode
 - A keyboard for the workshop
 
+### Update from an older VISE version
+1. Close the game.
+2. Copy the folders `mods` and `plugins` of the zip over the old ones and overwrite. Your parts stay.
+
 ### Something wrong?
-Tell us on [Discord](https://discord.gg/MtMuwZWtR) how it runs for you. If there is a problem, add the file `vise.log` (beside `vodka.exe`).
+Tell us on [Discord](https://discord.gg/MtMuwZWtR) and add the file `vise.log` (beside `vodka.exe`).
 
 ### Remove
 Close the game and delete `plugins\NV2Sounds.asi` and the folder `mods\stream\NV2SoundSystem`.
@@ -117,14 +116,14 @@ Leonida için bir araba ses sistemi atölyesi. Kendi arabana subwoofer ve LED ta
 
 GTA 6 hikâye modu için ücretsiz PC modu, yapan Nv2Days. Sadece oyunun 1.0.2.1 sürümünde çalışır.
 
-## Hangi sürüm bana lazım?
+## Desteklenen mod yükleyiciler
 
-| Neyle oynuyorsun | Sürüm | İndir | Kurulum |
+| Mod yükleyici | Destek | İndir | Kurulum |
 |---|---|---|---|
-| **ViceHook** (VODKA, VISE yok) | NV2 Sounds 1.2.3 ViceHook | [⬇ İndir](https://github.com/Nv2Studio/Nv2-Sounds/releases/latest) | [Kurulum](#nv2-sounds-123-vicehook-türkçe) |
-| **VISE** 1.2.5 ya da daha yeni | NV2 Sounds 1.2.4 VISE Beta | [⬇ İndir](https://github.com/Nv2Studio/Nv2-Sounds/releases/tag/v1.2.4-vise-beta) | [Kurulum](#nv2-sounds-124-vise-beta-türkçe) |
+| **ViceHook** (VODKA, VISE olmadan) | ✅ Var | [⬇ Releases](https://github.com/Nv2Studio/Nv2-Sounds/releases) | [ViceHook](#vicehook-türkçe) |
+| **VISE** 1.2.5 ya da daha yeni | ✅ Var | [⬇ Releases](https://github.com/Nv2Studio/Nv2-Sounds/releases) | [VISE](#vise-türkçe) |
 
-İkisinden yalnızca birini kur. "Source code" değil, `NV2.Sounds...zip` dosyasını indir. VISE dosyasının adında "VISE" yazar.
+Her mod yükleyicinin kendi release'i ve kendi sürüm numarası var. Releases sayfasında, kullandığın mod yükleyicinin adı yazan en yeni sürümü seç. "Source code" değil, `NV2.Sounds...zip` dosyasını indir. İkisinden yalnızca birini kur.
 
 ## Özellikler
 - $500 ile $7.500 arasında, araba başına bir kez alınan dört ses kategorisi. Yükseltirken yalnızca aradaki farkı ödersin.
@@ -137,13 +136,13 @@ GTA 6 hikâye modu için ücretsiz PC modu, yapan Nv2Days. Sadece oyunun 1.0.2.1
 
 ---
 
-## NV2 Sounds 1.2.3 ViceHook (Türkçe)
+## ViceHook (Türkçe)
 
-ViceHook ile çalışan VODKA için, VISE olmadan. **[⬇ 1.2.3 ViceHook'u indir](https://github.com/Nv2Studio/Nv2-Sounds/releases/latest)**
+ViceHook ile çalışan VODKA için, VISE olmadan. **[⬇ İndir](https://github.com/Nv2Studio/Nv2-Sounds/releases)**
 
 ### Kurulum
 1. Oyunu kapat.
-2. Release sayfasındaki Assets kısmından `NV2.Sounds.1.2.3.zip` dosyasını indir. İçindeki `mods` klasöründe ne varsa VODKA portunun `mods` klasörüne kopyala. Klasörler birleştirilsin mi diye sorarsa evet de.
+2. Releases sayfasından ViceHook sürümünü indir. İçindeki `mods` klasöründe ne varsa VODKA portunun `mods` klasörüne kopyala. Klasörler birleştirilsin mi diye sorarsa evet de.
 3. Orada daha yeni bir `ViceHook.dll` ya da `vicerpf_mods.dll` varsa kendininkini koru.
 4. Oyunu aç, haritadaki hoparlör simgesini takip ederek NV2 SOUNDS tabelasına git (Compass Marine).
 5. Arabayla kırmızı kepengin önünde dur, korna çal ve içeri gir. K'ye bas.
@@ -159,12 +158,8 @@ ViceHook ile çalışan VODKA için, VISE olmadan. **[⬇ 1.2.3 ViceHook'u indir
 3. Seninki daha yeni değilse zip'teki yeni `vicerpf_mods.dll` dosyasını kullan.
 4. `mods\SoundSystem.txt` kalsın: parçaların orada.
 
-### 1.2.3'teki yenilikler
-- `vicerpf_mods.dll` 0.2.8 eklendi. Başka bir mod yükleyici varken hoparlörlerin "LOADING..." ekranında kalması düzeldi.
-- Model dosyaları yüklenmediyse menü artık sonsuza kadar beklemek yerine bunu yazıyor.
-
 ### Hoparlörlerde "MODEL FILES NOT LOADED" mı yazıyor?
-`loose` klasörünün tamamını yeniden kopyala ve `vicerpf_mods.dll` 0.2.8 ya da daha yenisini kullan. Zip'in içinde var.
+`loose` klasörünün tamamını yeniden kopyala ve seninki daha yeni değilse zip'teki `vicerpf_mods.dll` dosyasını kullan.
 
 ### Kaldırma
 1. Oyunu kapat, `NV2Sounds.asi` dosyasını ve `mods\loose\NV2SoundSystem` klasörünü sil.
@@ -172,11 +167,9 @@ ViceHook ile çalışan VODKA için, VISE olmadan. **[⬇ 1.2.3 ViceHook'u indir
 
 ---
 
-## NV2 Sounds 1.2.4 VISE Beta (Türkçe)
+## VISE (Türkçe)
 
-Yalnızca [VISE (VI Script Extender)](https://github.com/letilav0/VISE) 1.2.5 ya da daha yenisi için. **[⬇ 1.2.4 VISE Beta'yı indir](https://github.com/Nv2Studio/Nv2-Sounds/releases/tag/v1.2.4-vise-beta)**
-
-Bu, modun ilk VISE sürümü, güncellemeleri gelecek.
+Yalnızca [VISE (VI Script Extender)](https://github.com/letilav0/VISE) 1.2.5 ya da daha yenisi için. **[⬇ İndir](https://github.com/Nv2Studio/Nv2-Sounds/releases)**
 
 ### Kurulum
 1. Oyunu kapat.
@@ -190,8 +183,12 @@ Bu, modun ilk VISE sürümü, güncellemeleri gelecek.
 - Oyunun 1.0.2.1 sürümü, hikâye modu
 - Atölye için klavye
 
+### Eski VISE sürümünden güncelleme
+1. Oyunu kapat.
+2. Zip'teki `mods` ve `plugins` klasörlerini eskilerin üstüne kopyala, üzerine yazmaya evet de. Parçaların kalır.
+
 ### Sorun mu var?
-Sende nasıl çalıştığını [Discord](https://discord.gg/MtMuwZWtR)'da yaz. Bir sorun varsa `vise.log` dosyasını da ekle (`vodka.exe`'nin yanında).
+[Discord](https://discord.gg/MtMuwZWtR)'da yaz ve `vise.log` dosyasını ekle (`vodka.exe`'nin yanında).
 
 ### Kaldırma
 Oyunu kapat, `plugins\NV2Sounds.asi` dosyasını ve `mods\stream\NV2SoundSystem` klasörünü sil.
