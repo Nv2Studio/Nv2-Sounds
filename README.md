@@ -72,7 +72,7 @@ Copy the whole `loose` folder again and use the `vicerpf_mods.dll` from the zip,
 Only for [VISE (VI Script Extender)](https://github.com/letilav0/VISE) 1.2.5 or newer. **[⬇ Download](https://github.com/Nv2Studio/Nv2-Sounds/releases)**
 
 ### Install
-1. Close the game.
+1. Close the game
 2. Coming from the ViceHook version: first move `mods\NV2Sounds.asi`, `mods\ViceHook.dll`, `mods\vicerpf_mods.dll` and `mods\loose\NV2SoundSystem` out of the game's `mods` folder. Two `ViceHook.dll` files at once can crash the game. Keep `mods\SoundSystem.txt`: your parts are in it.
 3. Copy the folders `mods` and `plugins` of the zip into the folder that holds `vodka.exe` (or your runner) and `vise.ini`. Say yes to merging folders.
 4. `vise.ini` must say `enable_overlay = true`.
