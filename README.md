@@ -18,23 +18,32 @@ Each mod loader has its own release and its own version number. On the releases 
 
 ## Features
 - Four sound categories, $500 to $7,500, bought once for each car. An upgrade costs only the difference.
-- 18 subwoofers with moving cones that make the open boot lid shake. Six of them light up.
+- Subwoofers with moving cones that make the open boot lid shake, many of them with lights: 30 in the ViceHook version, 18 in the VISE version.
+- Motorized systems, ViceHook version only: FLIP, RAISE, RISE, WINGS and SPIN open by themselves a second after you open the boot, and shut with it.
 - Ten lights, seven amplifiers and equalizers.
 - 11 colours with rainbow: steady, blinking or with the bass.
 - Turn a part with the mouse before you buy it, then place it, turn it and resize it yourself. Change or remove it later in MY CAR.
 - Set the bass strength with B on the radio page of the vehicle menu.
 - Park with the music on and people react: some like it, some complain, some film it and, rarely, friends come over to dance.
 
-<img width="1280" height="720" alt="NV2 Sounds Katalog 5" src="https://github.com/user-attachments/assets/5933a558-c659-402f-9961-3e5455b0bced" />
-<img width="1280" height="720" alt="NV2 Sounds Katalog 4" src="https://github.com/user-attachments/assets/a99a6638-3d4b-4d74-b735-9c0c924bad0a" />
-<img width="1280" height="720" alt="NV2 Sounds Katalog 3" src="https://github.com/user-attachments/assets/2281a63a-0288-44fe-aac8-b134402104cc" />
-<img width="1280" height="720" alt="NV2 Sounds Katalog 2" src="https://github.com/user-attachments/assets/c5935840-b2cb-4b83-b5e0-964d7e5a652a" />
 <img width="1280" height="720" alt="NV2 Sounds Katalog 1" src="https://github.com/user-attachments/assets/d0429904-3476-4437-9147-9e7985f40b6d" />
+<img width="1280" height="720" alt="NV2 Sounds Katalog 2" src="https://github.com/user-attachments/assets/c5935840-b2cb-4b83-b5e0-964d7e5a652a" />
+<img width="1280" height="720" alt="NV2 Sounds Katalog 3" src="https://github.com/user-attachments/assets/2281a63a-0288-44fe-aac8-b134402104cc" />
+<img width="1280" height="720" alt="NV2 Sounds Katalog 4" src="https://github.com/user-attachments/assets/a99a6638-3d4b-4d74-b735-9c0c924bad0a" />
+<img width="1280" height="720" alt="NV2 Sounds Katalog 5" src="https://github.com/user-attachments/assets/5933a558-c659-402f-9961-3e5455b0bced" />
+
+
+
+
 
 ---
 
 ## ViceHook
-<img width="1920" height="1080" alt="NV2 Sounds ViceHook" src="images/nv2-sounds-vicehook.jpg" />
+
+<img width="1920" height="1080" alt="NV2 Sounds 1 3 0 Katalog 1" src="https://github.com/user-attachments/assets/535f358a-d07b-4968-8b0c-b01cef97ffc1" />
+<img width="1920" height="1080" alt="NV2 Sounds 1 3 0 Katalog 2" src="https://github.com/user-attachments/assets/2d4b9d33-7bd1-440f-9dc4-22053730afd0" />
+<img width="1920" height="1080" alt="NV2 Sounds 1 3 0 Katalog 3" src="https://github.com/user-attachments/assets/ef175e48-ae79-4cc4-b562-02ad19d63fe1" />
+
 
 For VODKA with ViceHook, without VISE. **[⬇ Download](https://github.com/Nv2Studio/Nv2-Sounds/releases)**
 
@@ -56,7 +65,7 @@ For VODKA with ViceHook, without VISE. **[⬇ Download](https://github.com/Nv2St
 3. Use the new `vicerpf_mods.dll` from the zip, unless yours is newer.
 4. Keep `mods\SoundSystem.txt`: your parts are in it.
 
-### Speakers show "MODEL FILES NOT LOADED"?
+### Speakers show "MODEL FILES NOT LOADED", or a plain mark on the map?
 Copy the whole `loose` folder again and use the `vicerpf_mods.dll` from the zip, unless yours is newer.
 
 ### Remove
@@ -127,7 +136,8 @@ Her mod yükleyicinin kendi release'i ve kendi sürüm numarası var. Releases s
 
 ## Özellikler
 - $500 ile $7.500 arasında, araba başına bir kez alınan dört ses kategorisi. Yükseltirken yalnızca aradaki farkı ödersin.
-- Konileri oynayan ve açık bagaj kapağını titreten 18 subwoofer. Altısı ışıklı.
+- Konileri oynayan ve açık bagaj kapağını titreten, birçoğu ışıklı subwoofer'lar: ViceHook sürümünde 30, VISE sürümünde 18 tane.
+- Motorlu sistemler, yalnızca ViceHook sürümünde: FLIP, RAISE, RISE, WINGS ve SPIN, bagajı açtıktan bir saniye sonra kendiliğinden açılır, bagajla birlikte kapanır.
 - On ışık, yedi amfi ve ekolayzer.
 - Rainbow dahil 11 renk: sabit, yanıp sönen ya da basla birlikte.
 - Parçayı almadan önce mouse ile çevir, sonra yerini, yönünü ve boyutunu kendin ayarla. MY CAR'dan sonradan düzenle ya da çıkar.
@@ -158,7 +168,7 @@ ViceHook ile çalışan VODKA için, VISE olmadan. **[⬇ İndir](https://github
 3. Seninki daha yeni değilse zip'teki yeni `vicerpf_mods.dll` dosyasını kullan.
 4. `mods\SoundSystem.txt` kalsın: parçaların orada.
 
-### Hoparlörlerde "MODEL FILES NOT LOADED" mı yazıyor?
+### Hoparlörlerde "MODEL FILES NOT LOADED" mı yazıyor, haritada düz bir işaret mi var?
 `loose` klasörünün tamamını yeniden kopyala ve seninki daha yeni değilse zip'teki `vicerpf_mods.dll` dosyasını kullan.
 
 ### Kaldırma
